@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Numbered List Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Numbered List Generator</h2>
+
+    <p>Paste your numbers (one per line):</p>
+    <textarea id="input" placeholder="Example:
+2
+3
+4
+4"></textarea>
+
+    <button id="generate">Generate numbered list</button>
+
+    <div style="display: flex; align-items: center; gap: 10px;">
+      <h3 style="margin: 0;">Result:</h3>
+      <button id="copy" style="display: none;">Copy Result</button>
+    </div>
+    <ol id="output"></ol>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
